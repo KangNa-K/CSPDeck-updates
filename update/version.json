@@ -1,8 +1,8 @@
 {
-  "versionCode": 35,
-  "versionName": "1.6.4",
-  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/808506863",
-  "sha256": "37bc5b5c9caf8a00b18790a7eb0157b018105d236f65305f0e3d7c0e94872a04",
-  "size": 51868285,
-  "notes": "- 修正外设键位提示的旋转布局：仅旋转手柄示意图，快捷键文字说明始终正向显示在手柄下方。\n- 标题和执行反馈保持正向，预览、拖动范围与实际悬浮窗按新布局同步计算。\n- 保留 1.6.3 的已绑定快捷键过滤与按压高亮响应优化。"
+  "versionCode": 36,
+  "versionName": "1.6.5",
+  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/808785015",
+  "sha256": "fc93ffc7fcf27c50dc3266ab82e4000c96097f342b6f432218af3a7eed8be701",
+  "size": 52102141,
+  "notes": "- 修复自定义菜单文字在高分辨率屏幕上过小的问题，列表与网格菜单显示更清晰。\n- 放大菜单底部操作提示及不可用说明，长按查看完整名称时保持一致字号。\n- 包含本机已验证的颜色模式切换和相关界面修正。\n- 保留现有菜单布局、快捷键和配置。"
 }
