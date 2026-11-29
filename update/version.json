@@ -1,8 +1,8 @@
 {
-  "versionCode": 34,
-  "versionName": "1.6.3",
-  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/808435212",
-  "sha256": "b925d2a0ba0fcaa79d5dcbbc1c7465146f3e23481ddd96097e80207cb0deae8d",
-  "size": 51868281,
-  "notes": "- 外设键位提示新增显示方向设置，支持 0°、顺时针 90°、180°、逆时针 90°，预览和悬浮提示同步旋转。\n- 快捷键说明仅显示已绑定的触发方式及相关组合，减少未绑定内容干扰。\n- 优化按压高亮响应，取消额外等待并复用提示数据，降低显示延迟。\n\n显示方向入口：设置 → 外设键位提示 → 预览与调整 → 显示方向。"
+  "versionCode": 35,
+  "versionName": "1.6.4",
+  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/808506863",
+  "sha256": "37bc5b5c9caf8a00b18790a7eb0157b018105d236f65305f0e3d7c0e94872a04",
+  "size": 51868285,
+  "notes": "- 修正外设键位提示的旋转布局：仅旋转手柄示意图，快捷键文字说明始终正向显示在手柄下方。\n- 标题和执行反馈保持正向，预览、拖动范围与实际悬浮窗按新布局同步计算。\n- 保留 1.6.3 的已绑定快捷键过滤与按压高亮响应优化。"
 }
