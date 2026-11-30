@@ -1,8 +1,8 @@
 {
-  "versionCode": 37,
-  "versionName": "1.6.6",
-  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/812938084",
-  "sha256": "d92982e6ecfb816fe9b262d367d921fce4bd2e01158411dbefeca3238d712f37",
+  "versionCode": 38,
+  "versionName": "1.6.7",
+  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/813361324",
+  "sha256": "4054a0ff173ce149f4882fdfd76d449fa6de3dae2d4637e3ad7871039353659a",
   "size": 52102141,
-  "notes": "- 图层操作弹窗的点击范围收窄到缩略图列。点击图层名称时，CSP 会处理原生图层操作。\n- 统一两条触摸检测路径的边界判断，减少在缩略图边缘误触发弹窗的情况。"
+  "notes": "- 修复外设提示旋转后的按键标记方向，A/B/X/Y、肩键文字和功能图标保持正向可读。\n- Micro 肩键统一显示为 L1、L2、R1、R2。\n- 十字方向键保持原有方向；Q36 的 ShanWan 品牌文字随手柄旋转，竖握时竖向显示。"
 }
