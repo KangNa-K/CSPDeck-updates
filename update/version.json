@@ -1,8 +1,8 @@
 {
-  "versionCode": 36,
-  "versionName": "1.6.5",
-  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/808785015",
-  "sha256": "fc93ffc7fcf27c50dc3266ab82e4000c96097f342b6f432218af3a7eed8be701",
+  "versionCode": 37,
+  "versionName": "1.6.6",
+  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/812938084",
+  "sha256": "d92982e6ecfb816fe9b262d367d921fce4bd2e01158411dbefeca3238d712f37",
   "size": 52102141,
-  "notes": "- 修复自定义菜单文字在高分辨率屏幕上过小的问题，列表与网格菜单显示更清晰。\n- 放大菜单底部操作提示及不可用说明，长按查看完整名称时保持一致字号。\n- 包含本机已验证的颜色模式切换和相关界面修正。\n- 保留现有菜单布局、快捷键和配置。"
+  "notes": "- 图层操作弹窗的点击范围收窄到缩略图列。点击图层名称时，CSP 会处理原生图层操作。\n- 统一两条触摸检测路径的边界判断，减少在缩略图边缘误触发弹窗的情况。"
 }
