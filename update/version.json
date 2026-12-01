@@ -1,8 +1,8 @@
 {
-  "versionCode": 41,
-  "versionName": "1.7.0",
-  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/815292518",
-  "sha256": "c9475b82c4787ecf2c2eed627c6862822163f083c4913746de55e6695e7c9450",
+  "versionCode": 42,
+  "versionName": "1.7.1",
+  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/815547903",
+  "sha256": "f9591ed5ee0ae6787805a2d498ee5140b9b7101a819345a090fa2bb5bf78ec66",
   "size": 52151381,
-  "notes": "- 色轮、调色和 LAB 弹窗可分别配置色轮、滑块、色板与历史颜色的组合和顺序，支持固定面板内即时切换。\n- 管理界面、悬浮工具栏与 CSP 内嵌面板统一浅色、深色及 CSP 蓝样式，优化窄屏和大字号下的布局。\n- 优化色板、图层面板、笔刷库、外设导航与 S Pen 音效设置。\n- 移除独立工作流传输入口及选择性导入导出功能，完整配置备份仍可使用。"
+  "notes": "修复点按色轮弹窗右上角设置后，色轮和控制器消失的问题。"
 }
