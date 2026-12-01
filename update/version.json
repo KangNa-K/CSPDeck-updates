@@ -1,8 +1,8 @@
 {
-  "versionCode": 38,
-  "versionName": "1.6.7",
-  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/813361324",
-  "sha256": "4054a0ff173ce149f4882fdfd76d449fa6de3dae2d4637e3ad7871039353659a",
-  "size": 52102141,
-  "notes": "- 修复外设提示旋转后的按键标记方向，A/B/X/Y、肩键文字和功能图标保持正向可读。\n- Micro 肩键统一显示为 L1、L2、R1、R2。\n- 十字方向键保持原有方向；Q36 的 ShanWan 品牌文字随手柄旋转，竖握时竖向显示。"
+  "versionCode": 41,
+  "versionName": "1.7.0",
+  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/815292518",
+  "sha256": "c9475b82c4787ecf2c2eed627c6862822163f083c4913746de55e6695e7c9450",
+  "size": 52151381,
+  "notes": "- 色轮、调色和 LAB 弹窗可分别配置色轮、滑块、色板与历史颜色的组合和顺序，支持固定面板内即时切换。\n- 管理界面、悬浮工具栏与 CSP 内嵌面板统一浅色、深色及 CSP 蓝样式，优化窄屏和大字号下的布局。\n- 优化色板、图层面板、笔刷库、外设导航与 S Pen 音效设置。\n- 移除独立工作流传输入口及选择性导入导出功能，完整配置备份仍可使用。"
 }
