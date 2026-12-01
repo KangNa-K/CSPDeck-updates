@@ -1,8 +1,8 @@
 {
-  "versionCode": 42,
-  "versionName": "1.7.1",
-  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/815547903",
-  "sha256": "f9591ed5ee0ae6787805a2d498ee5140b9b7101a819345a090fa2bb5bf78ec66",
-  "size": 52151381,
-  "notes": "修复点按色轮弹窗右上角设置后，色轮和控制器消失的问题。"
+  "versionCode": 43,
+  "versionName": "1.7.2",
+  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/816380577",
+  "sha256": "4ab6ec7facca3f88e7ac4ab943da8e28a7ca0b73fdb031a73a768f241e704b95",
+  "size": 52151933,
+  "notes": "色轮设置面板采用悬浮主题，支持跟手拖动排序和边缘自动滚动，修复点按面板外误切色轮模式。"
 }
