@@ -1,8 +1,8 @@
 {
-  "versionCode": 45,
-  "versionName": "1.8.0",
-  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/820171524",
-  "sha256": "87c05cea93be190f832e3fdac926c80619b9848225dc94e4ae293d9930c10bdb",
+  "versionCode": 46,
+  "versionName": "1.8.1",
+  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/820458565",
+  "sha256": "97ad7c51ccc65e23ac5e1ece5e4f5ab333bbc8f80ce20470da4284c063e03cd9",
   "size": 52283041,
-  "notes": "外设单键与组合键支持单击、双击和连发，新增外设配置切换和发送模式，优化色轮配色预览，恢复 30 天免费试用。"
+  "notes": "色轮弹窗支持分别选择 RGB、HSV、HSL、LAB、OKLab 和 OKLCh 滑块组，可同时显示多组并调整顺序。固定面板隐藏滑块后会记住分组和顺序，「全部」会补齐缺少的区块。"
 }
