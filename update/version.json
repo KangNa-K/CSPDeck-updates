@@ -1,8 +1,8 @@
 {
-  "versionCode": 43,
-  "versionName": "1.7.2",
-  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/816380577",
-  "sha256": "4ab6ec7facca3f88e7ac4ab943da8e28a7ca0b73fdb031a73a768f241e704b95",
-  "size": 52151933,
-  "notes": "色轮设置面板采用悬浮主题，支持跟手拖动排序和边缘自动滚动，修复点按面板外误切色轮模式。"
+  "versionCode": 45,
+  "versionName": "1.8.0",
+  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/820171524",
+  "sha256": "87c05cea93be190f832e3fdac926c80619b9848225dc94e4ae293d9930c10bdb",
+  "size": 52283041,
+  "notes": "外设单键与组合键支持单击、双击和连发，新增外设配置切换和发送模式，优化色轮配色预览，恢复 30 天免费试用。"
 }
