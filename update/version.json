@@ -1,8 +1,8 @@
 {
-  "versionCode": 47,
-  "versionName": "1.9.0",
-  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/826321822",
-  "sha256": "00405aa2d7e74bf7ba204c2f5b734f34401f946b99aa7c8f88002184ccac2df5",
-  "size": 52483246,
-  "notes": "新增 TourBox Elite 蓝牙连接与绘画预设，支持自定义按键、旋钮功能、转动加速和触觉反馈。Android 14 及以上可配合 Shizuku 和 S Pen 悬停，用旋钮模拟画布中键拖动或滑块拖动。\n更新 8BitDo Micro、Q36 和外接键盘的绑定界面，改进设备图、动作选择与硬件 HUD。\n色轮弹窗可按工作区保存布局。新增可选的 Procraft 笔尖音效。\n修复部分情况下 Ctrl、Shift 等修饰键松开后仍被识别为按下的问题，并改进模拟鼠标拖动中断后的释放处理。"
+  "versionCode": 48,
+  "versionName": "1.9.1",
+  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/829927015",
+  "sha256": "04aeecf5e1fb42cc8fccb21851b92bd96236368960399a99245f9197dc52d3c0",
+  "size": 52548808,
+  "notes": "改进自定义径向菜单、取色弹窗和导航器的操作体验。\n改进 TourBox 旋钮和外接设备操作，TourBox 的屏幕提示现在会显示刚刚触发的实体控件。\n屏幕快捷键键盘新增 Delete、Insert、Home、End、Page Up 和 Page Down。\n修复连接切换后，旧连接的滑块回读可能影响当前笔刷大小和不透明度的问题。"
 }
