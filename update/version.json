@@ -1,8 +1,8 @@
 {
-  "versionCode": 50,
-  "versionName": "1.10.1",
-  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/835371192",
-  "sha256": "8d2303c1cf2122400bf3dcdd72af3431eac9b9ffb39df3dd8568b30d7f6735a9",
-  "size": 52645558,
-  "notes": "工具轮选项显示对应的工具图标，有子工具预览时一并显示。\n工具轮内圈的画笔、橡皮和涂抹分组加入悬停与按压反馈，蓝色弧线标记当前分组。"
+  "versionCode": 51,
+  "versionName": "1.10.2",
+  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/835446392",
+  "sha256": "90bcc3ca6e7df397bf89a5948c93e9902c991e7e321e54bdbf16135ec4bd8ea4",
+  "size": 52661942,
+  "notes": "修复 TourBox Elite 错误显示 Lite 按键图的问题，设备名称与示意图会同步显示。\nTourBox 按键配置页可手动选择 Elite、Elite Plus、NEO 或 Lite 的按键图，也可恢复自动识别。选择会按设备保存，已有按键绑定继续使用。"
 }
