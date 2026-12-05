@@ -1,8 +1,8 @@
 {
-  "versionCode": 52,
-  "versionName": "1.10.3",
-  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/835613756",
-  "sha256": "9f0e12a580f975d0f4d92911477ea050118df2fac5777f22820213d5975c176f",
+  "versionCode": 53,
+  "versionName": "1.10.4",
+  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/835689414",
+  "sha256": "d90e007153e37cb48ce7c8f0ab9ca9ee96ff14741018545ed3d043ec193ab69a",
   "size": 52661942,
-  "notes": "统一 TourBox Elite 和 NEO 按键图的样式，Elite Plus 与 Elite 的机身示意图宽高一致。\nTourBox 手动选择的型号图会同步到布局的外设键位提示。按下按键时以蓝色高亮。\n修复图层弹窗中的「删除」按钮，确认后删除 CSP 中当前选中的图层。"
+  "notes": "修复切换到 TourBox Elite Plus 后设备示意图未立即更新的问题。按键设置页和布局中的外接设备预览现在会随所选型号同步换图。"
 }
