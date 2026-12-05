@@ -1,8 +1,8 @@
 {
-  "versionCode": 54,
-  "versionName": "1.10.5",
-  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/835842830",
-  "sha256": "61aa86c3b0ee07f4f8d4b7ab5cf375b66632b8cc35ce06463886b5f232599e2d",
-  "size": 52444930,
-  "notes": "悬浮图层菜单启用「删除」。确认后删除 CSP 中当前选中的所有图层，确认期间切换窗口会取消操作。\n改进 TourBox 机型识别，以及按键设置页与外设提示预览的机型同步。\n移除 CSP 内置测试模式。"
+  "versionCode": 55,
+  "versionName": "1.10.6",
+  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/836426309",
+  "sha256": "82b7dbbf5fbf52ebc92c692f5730cfe302894f957226fb073583f75e1b4dd8a1",
+  "size": 28024266,
+  "notes": "CSPDeck 全部功能免费开放，取消激活码和试用期。设置页保留应用更新入口。\n修复悬浮工具栏边缘的触控偏差，覆盖普通悬浮窗和无障碍悬浮窗。\n补齐工具轮中心色块周围的底色。"
 }
