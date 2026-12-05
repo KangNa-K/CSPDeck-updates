@@ -1,8 +1,8 @@
 {
-  "versionCode": 49,
-  "versionName": "1.10.0",
-  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/835280407",
-  "sha256": "4c3e2954ca9a41191143f84247b479f08fd5612b4ab14901a15c51bb9512011b",
+  "versionCode": 50,
+  "versionName": "1.10.1",
+  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/835371192",
+  "sha256": "8d2303c1cf2122400bf3dcdd72af3431eac9b9ffb39df3dd8568b30d7f6735a9",
   "size": 52645558,
-  "notes": "自定义菜单新增工具轮，可分组配置常用工具、颜色和笔刷参数，并用触控或外接设备切换。\nTourBox 新增 USB 连接和机型示意图。工具轮打开时，使用快捷键调节不透明度也能把输入交还给 CSP。\n改进顶栏拖动、尺寸调整和从顶栏双指下拉通知栏的手势，以及取色弹窗的交互。\n悬浮图层菜单停用「删除」，避免误删同时选中但未显示的图层。"
+  "notes": "工具轮选项显示对应的工具图标，有子工具预览时一并显示。\n工具轮内圈的画笔、橡皮和涂抹分组加入悬停与按压反馈，蓝色弧线标记当前分组。"
 }
