@@ -1,8 +1,8 @@
 {
-  "versionCode": 53,
-  "versionName": "1.10.4",
-  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/835689414",
-  "sha256": "d90e007153e37cb48ce7c8f0ab9ca9ee96ff14741018545ed3d043ec193ab69a",
-  "size": 52661942,
-  "notes": "修复切换到 TourBox Elite Plus 后设备示意图未立即更新的问题。按键设置页和布局中的外接设备预览现在会随所选型号同步换图。"
+  "versionCode": 54,
+  "versionName": "1.10.5",
+  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/835842830",
+  "sha256": "61aa86c3b0ee07f4f8d4b7ab5cf375b66632b8cc35ce06463886b5f232599e2d",
+  "size": 52444930,
+  "notes": "悬浮图层菜单启用「删除」。确认后删除 CSP 中当前选中的所有图层，确认期间切换窗口会取消操作。\n改进 TourBox 机型识别，以及按键设置页与外设提示预览的机型同步。\n移除 CSP 内置测试模式。"
 }
