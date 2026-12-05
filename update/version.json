@@ -1,8 +1,8 @@
 {
-  "versionCode": 55,
-  "versionName": "1.10.6",
-  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/836426309",
-  "sha256": "82b7dbbf5fbf52ebc92c692f5730cfe302894f957226fb073583f75e1b4dd8a1",
-  "size": 28024266,
-  "notes": "CSPDeck 全部功能免费开放，取消激活码和试用期。设置页保留应用更新入口。\n修复悬浮工具栏边缘的触控偏差，覆盖普通悬浮窗和无障碍悬浮窗。\n补齐工具轮中心色块周围的底色。"
+  "versionCode": 57,
+  "versionName": "1.10.8",
+  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/837304860",
+  "sha256": "d8c5d0fa8067a4496836db646842a8dacb6f008f10f715206aaac207ced1d3dc",
+  "size": 28052674,
+  "notes": "外键长按时，拾色器切回跟随即可继续连续取色。固定面板也能拖动和缩放，尺寸会记住。\n拾色器加入空心／实心圆按钮，通过 CSP Companion 切换从当前图层或所有图层吸色。\n修复切换弹窗后点外部无法关闭的问题，并改进 Companion 断线重连后的原工具恢复。\n色板列表和操作菜单贴近触发位置展开。图片提色保存失败时保留预览，可直接重试。LAB 藏色模式恢复深灰棋盘格，用于标记 sRGB 色域以外的区域。"
 }
