@@ -1,8 +1,8 @@
 {
-  "versionCode": 51,
-  "versionName": "1.10.2",
-  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/835446392",
-  "sha256": "90bcc3ca6e7df397bf89a5948c93e9902c991e7e321e54bdbf16135ec4bd8ea4",
+  "versionCode": 52,
+  "versionName": "1.10.3",
+  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/835613756",
+  "sha256": "9f0e12a580f975d0f4d92911477ea050118df2fac5777f22820213d5975c176f",
   "size": 52661942,
-  "notes": "修复 TourBox Elite 错误显示 Lite 按键图的问题，设备名称与示意图会同步显示。\nTourBox 按键配置页可手动选择 Elite、Elite Plus、NEO 或 Lite 的按键图，也可恢复自动识别。选择会按设备保存，已有按键绑定继续使用。"
+  "notes": "统一 TourBox Elite 和 NEO 按键图的样式，Elite Plus 与 Elite 的机身示意图宽高一致。\nTourBox 手动选择的型号图会同步到布局的外设键位提示。按下按键时以蓝色高亮。\n修复图层弹窗中的「删除」按钮，确认后删除 CSP 中当前选中的图层。"
 }
