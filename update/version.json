@@ -1,8 +1,8 @@
 {
-  "versionCode": 57,
-  "versionName": "1.10.8",
-  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/837304860",
-  "sha256": "d8c5d0fa8067a4496836db646842a8dacb6f008f10f715206aaac207ced1d3dc",
-  "size": 28052674,
-  "notes": "外键长按时，拾色器切回跟随即可继续连续取色。固定面板也能拖动和缩放，尺寸会记住。\n拾色器加入空心／实心圆按钮，通过 CSP Companion 切换从当前图层或所有图层吸色。\n修复切换弹窗后点外部无法关闭的问题，并改进 Companion 断线重连后的原工具恢复。\n色板列表和操作菜单贴近触发位置展开。图片提色保存失败时保留预览，可直接重试。LAB 藏色模式恢复深灰棋盘格，用于标记 sRGB 色域以外的区域。"
+  "versionCode": 58,
+  "versionName": "1.10.9",
+  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/839753442",
+  "sha256": "281423d2a126e9296b0da72ff374668142e4f49293535beb8479abd13c9d986a",
+  "size": 28072970,
+  "notes": "绑定外设按键时，切换到 Quick Access 或自定义快捷键会直接显示选择界面，独立宏可直接编辑步骤。\n支持为符合条件的工具绑定单独开启「长按后松手恢复」，并可在顶栏调整判定时长。修复叠按两个 Quick Access 工具键时，按不同顺序松手可能无法恢复的问题。\n旧版已停用的普通绑定可以通过「恢复绑定」重新启用。TourBox 旋钮的两个方向可分别绑定动作。\n修复应用从后台返回时可能跳回首页的问题。"
 }
