@@ -1,8 +1,8 @@
 {
-  "versionCode": 58,
-  "versionName": "1.10.9",
-  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/839753442",
-  "sha256": "281423d2a126e9296b0da72ff374668142e4f49293535beb8479abd13c9d986a",
-  "size": 28072970,
-  "notes": "绑定外设按键时，切换到 Quick Access 或自定义快捷键会直接显示选择界面，独立宏可直接编辑步骤。\n支持为符合条件的工具绑定单独开启「长按后松手恢复」，并可在顶栏调整判定时长。修复叠按两个 Quick Access 工具键时，按不同顺序松手可能无法恢复的问题。\n旧版已停用的普通绑定可以通过「恢复绑定」重新启用。TourBox 旋钮的两个方向可分别绑定动作。\n修复应用从后台返回时可能跳回首页的问题。"
+  "versionCode": 59,
+  "versionName": "1.10.10",
+  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/841880097",
+  "sha256": "73f72b089581a20e2974f792ec970a6768e5ddb503c2b2f2d78cb142705f24f5",
+  "size": 28131750,
+  "notes": "- 重做 TourBox、8BitDo Micro 和 Q36 的外设按键工作台。宽屏会在设备图上标注绑定，窄屏上可在绑定列表中查看和编辑。\n- 按下实体组合键会直接打开完整组合的设置，可为尚未绑定的组合添加动作。保留手动筛选和添加组合的入口。\n- 外设绑定预览会标出「已停用」。AB 模式可分别查看按下和松手的快捷键。\n- 修复从右向左布局下设备图标签与引线错位的问题。"
 }
