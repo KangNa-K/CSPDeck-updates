@@ -1,8 +1,8 @@
 {
-  "versionCode": 62,
-  "versionName": "1.10.12",
-  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/845515045",
-  "sha256": "07277ad8137c2e2694288bf6d5d65b3da0d0227d00c0688b35f14072acf0212e",
-  "size": 7496129,
-  "notes": "- 新增 W911 设备平面图，按实物布局绘制按键、旋钮、滚轮和四向摇杆，统一使用黑白扁平样式。\n- 支持在外接键盘设置中从平面图选择控件并录入设备输入，按下时可在设置页和悬浮 HUD 中查看高亮反馈。"
+  "versionCode": 63,
+  "versionName": "1.10.13",
+  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/847437431",
+  "sha256": "c0e95b89476b3156dfc6cd36759d926b208a669dc2be3a0ffd4495a0e961eb36",
+  "size": 7543545,
+  "notes": "- 调色弹窗支持在同一个工作区排列色轮、LAB 色面和色板。工具栏与硬件快捷键各自使用独立的工作区设置。\n- 色板新增「框选画面提色」，可移动或调整选区后生成色板。截图会排除工具栏与面板标题、边框。\n- 修复从透明色切换到相同 RGB 的不透明色块时，画笔颜色可能没有同步的问题。\n- 完善 W911 旋钮绑定，避免按键重复分配，并在 HUD 中标明已停用的旋钮。\n- 侧边把手新增「长按显示，松手关闭」工具轮手势。"
 }
