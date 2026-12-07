@@ -1,8 +1,8 @@
 {
-  "versionCode": 61,
-  "versionName": "1.10.10",
-  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/841963038",
-  "sha256": "fc005d51e41336932410c8371a9c8a75314179dbb7a2ff6ffb84a6563cbf71f4",
-  "size": 7485645,
-  "notes": "- 移除用于识别工具属性窗口的离线 OCR，显著缩小安装包。\n- 点击「液化」只切换工具。旧配置里的自动开窗命令也会跳过，仍可手动打开「工具属性」。"
+  "versionCode": 62,
+  "versionName": "1.10.12",
+  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/845515045",
+  "sha256": "07277ad8137c2e2694288bf6d5d65b3da0d0227d00c0688b35f14072acf0212e",
+  "size": 7496129,
+  "notes": "- 新增 W911 设备平面图，按实物布局绘制按键、旋钮、滚轮和四向摇杆，统一使用黑白扁平样式。\n- 支持在外接键盘设置中从平面图选择控件并录入设备输入，按下时可在设置页和悬浮 HUD 中查看高亮反馈。"
 }
