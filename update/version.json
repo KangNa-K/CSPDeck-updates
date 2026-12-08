@@ -1,8 +1,8 @@
 {
-  "versionCode": 63,
-  "versionName": "1.10.13",
-  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/847437431",
-  "sha256": "c0e95b89476b3156dfc6cd36759d926b208a669dc2be3a0ffd4495a0e961eb36",
-  "size": 7543545,
-  "notes": "- 调色弹窗支持在同一个工作区排列色轮、LAB 色面和色板。工具栏与硬件快捷键各自使用独立的工作区设置。\n- 色板新增「框选画面提色」，可移动或调整选区后生成色板。截图会排除工具栏与面板标题、边框。\n- 修复从透明色切换到相同 RGB 的不透明色块时，画笔颜色可能没有同步的问题。\n- 完善 W911 旋钮绑定，避免按键重复分配，并在 HUD 中标明已停用的旋钮。\n- 侧边把手新增「长按显示，松手关闭」工具轮手势。"
+  "versionCode": 64,
+  "versionName": "1.11.0",
+  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/849487421",
+  "sha256": "0ab27218347782d3e84c5448fbbf5aefe3304a114b3af2cea21f829c321b0eb1",
+  "size": 7647613,
+  "notes": "- 外接设备支持导入自定义设备图。可先预览和校正，连接设备后保存，再为按键、方向键、摇杆和旋钮录入输入并绑定动作。\n- 自定义设备图可在外设设置和悬浮 HUD 中显示按键高亮，支持菜单导航和随配置备份。组合键会排除同一控件的互斥方向，导入时会检查机身轮廓。\n- 修复实体键盘无法录入 Esc 的问题，支持 Esc 和 Ctrl + Esc。录入期间设备断开时会清除未完成的输入，可继续录入下一次按键。"
 }
