@@ -1,8 +1,8 @@
 {
-  "versionCode": 65,
-  "versionName": "1.11.1",
-  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/852948846",
-  "sha256": "b76801818a67fc069b53831b82594a057d965046e775ae5257f6061ec4673979",
-  "size": 7670870,
-  "notes": "- 更新设备图通用提示词。同规格键帽按行列对齐并保持均匀键缝，普通键帽省略装饰图案，光面旋钮只保留外形和轮缘。\n- 自定义设备图可绘制底板、接缝、异形键轮廓和轮面刻槽，导入预览和悬浮 HUD 均可显示这些细节。\n- 导入界面加入 TourBox Elite Plus 示例，可预览设备图，并分享 TourBox Elite Plus、Q36 和 W911 的参考线稿。"
+  "versionCode": 66,
+  "versionName": "1.11.2",
+  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/856029394",
+  "sha256": "e839f8421dc4e8acbbf883a260eae79025d1b18bcf19cf6215627f63a5366f4d",
+  "size": 7675602,
+  "notes": "- 优化笔刷库滑动。抬笔后即使笔尖仍悬停，列表也会自然减速，重新落笔可立即停住。短快划只收到落笔和抬笔事件时，也能滚动并避免误选笔刷。\n- 双列库的分组、自定义菜单、设置、图层菜单和选区工具栏也支持惯性滚动。设置从顶部标签起划时会续滑，拖动时保持当前标签。"
 }
