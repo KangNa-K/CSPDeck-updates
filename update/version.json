@@ -1,8 +1,8 @@
 {
-  "versionCode": 64,
-  "versionName": "1.11.0",
-  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/849487421",
-  "sha256": "0ab27218347782d3e84c5448fbbf5aefe3304a114b3af2cea21f829c321b0eb1",
-  "size": 7647613,
-  "notes": "- 外接设备支持导入自定义设备图。可先预览和校正，连接设备后保存，再为按键、方向键、摇杆和旋钮录入输入并绑定动作。\n- 自定义设备图可在外设设置和悬浮 HUD 中显示按键高亮，支持菜单导航和随配置备份。组合键会排除同一控件的互斥方向，导入时会检查机身轮廓。\n- 修复实体键盘无法录入 Esc 的问题，支持 Esc 和 Ctrl + Esc。录入期间设备断开时会清除未完成的输入，可继续录入下一次按键。"
+  "versionCode": 65,
+  "versionName": "1.11.1",
+  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/852948846",
+  "sha256": "b76801818a67fc069b53831b82594a057d965046e775ae5257f6061ec4673979",
+  "size": 7670870,
+  "notes": "- 更新设备图通用提示词。同规格键帽按行列对齐并保持均匀键缝，普通键帽省略装饰图案，光面旋钮只保留外形和轮缘。\n- 自定义设备图可绘制底板、接缝、异形键轮廓和轮面刻槽，导入预览和悬浮 HUD 均可显示这些细节。\n- 导入界面加入 TourBox Elite Plus 示例，可预览设备图，并分享 TourBox Elite Plus、Q36 和 W911 的参考线稿。"
 }
