@@ -1,8 +1,8 @@
 {
-  "versionCode": 69,
-  "versionName": "1.11.5",
-  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/870143844",
-  "sha256": "3cf0a9cc2ae3052dbe111fd58c90c87c1c487b2c616eb7a645abe7db3b46f22c",
-  "size": 7715522,
-  "notes": "- 修复图层弹窗收起后残留标题、边框和按钮高亮的问题，点一次即可关闭。\n- 侧边栏停靠在右侧时，顶部和侧栏按钮弹出的菜单会向画布侧避让。打开原生图层或素材面板时，侧栏临时让出空间，关闭后复位。"
+  "versionCode": 70,
+  "versionName": "1.11.6",
+  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/871756857",
+  "sha256": "cc0a8571d1b46b0fea67f87c9375a2421cc39b306c0a67795f9098bfccf16eb7",
+  "size": 7696442,
+  "notes": "- 优化管理界面、硬件工作台和布局设置，统一控件样式、圆角与弹窗动效。\n- 修复搜索框在弹窗和下拉菜单中可能导致崩溃的问题。\n- 修复侧栏避让原生面板后拖动跳位的问题，临时避让不会改变保存的停靠位置。\n- 修复硬件调节笔刷大小和不透明度时，预览窗口定位偏移的问题。"
 }
