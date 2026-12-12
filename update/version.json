@@ -1,8 +1,8 @@
 {
-  "versionCode": 66,
-  "versionName": "1.11.2",
-  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/856029394",
-  "sha256": "e839f8421dc4e8acbbf883a260eae79025d1b18bcf19cf6215627f63a5366f4d",
-  "size": 7675602,
-  "notes": "- 优化笔刷库滑动。抬笔后即使笔尖仍悬停，列表也会自然减速，重新落笔可立即停住。短快划只收到落笔和抬笔事件时，也能滚动并避免误选笔刷。\n- 双列库的分组、自定义菜单、设置、图层菜单和选区工具栏也支持惯性滚动。设置从顶部标签起划时会续滑，拖动时保持当前标签。"
+  "versionCode": 67,
+  "versionName": "1.11.3",
+  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/868763786",
+  "sha256": "1b72941b7d2272c7baceed1c3550d9ff4b4df28af5a755323f0d4cfb14a3de97",
+  "size": 7684054,
+  "notes": "- 新增“长按一次”触发方式，可单独设置全局长按阈值，并与单击、双击和按住连发组合使用。按键编辑器会提示旋钮转动及按键组冲突。\n- TourBox Elite Plus 设备图已同步最新结构，浅色和深色模式均更新滚轮支架、D-Pad 底板、插座、连接块、螺丝孔和旋转方向。\n- 优化按键图中的选中、按压和连接线显示，改善深色背景下的连线与高亮对比度。\n- 管理界面、系统栏和窗口背景现在完整跟随浅色、深色及跟随系统主题，减少启动和页面切换时的背景闪色。\n"
 }
