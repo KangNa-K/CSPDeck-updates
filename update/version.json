@@ -1,8 +1,8 @@
 {
-  "versionCode": 68,
-  "versionName": "1.11.4",
-  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/869807026",
-  "sha256": "71b27fa13afc8a993a759c4be3919666619695214d68ffdde675b05de16b37c6",
-  "size": 7714322,
-  "notes": "- 重做「布局」页，悬浮工具栏和外设键位提示分为独立标签。宽屏显示预览与设置双栏，窄屏上下排列。\n- 悬浮工具栏用中性灰画布展示完整布局，顶部工具栏使用实际配色。支持将侧边栏放在左边或右边，也可以从预览直接打开对应的动作设置。\n- 放大外设键位提示预览，拖动可调整面板位置，横屏和竖屏的位置分别保存。\n- 「悬浮动作」支持搜索当前布局的子动作，切换动作或页面后可继续编辑绑定草稿。修复 Procreate 搜索混入经典布局动作，以及窗口偏移时读屏跳过预览按钮的问题。\n"
+  "versionCode": 69,
+  "versionName": "1.11.5",
+  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/870143844",
+  "sha256": "3cf0a9cc2ae3052dbe111fd58c90c87c1c487b2c616eb7a645abe7db3b46f22c",
+  "size": 7715522,
+  "notes": "- 修复图层弹窗收起后残留标题、边框和按钮高亮的问题，点一次即可关闭。\n- 侧边栏停靠在右侧时，顶部和侧栏按钮弹出的菜单会向画布侧避让。打开原生图层或素材面板时，侧栏临时让出空间，关闭后复位。"
 }
