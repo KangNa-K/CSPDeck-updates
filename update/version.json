@@ -1,8 +1,8 @@
 {
-  "versionCode": 70,
-  "versionName": "1.11.6",
-  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/871756857",
-  "sha256": "cc0a8571d1b46b0fea67f87c9375a2421cc39b306c0a67795f9098bfccf16eb7",
-  "size": 7696442,
-  "notes": "- 优化管理界面、硬件工作台和布局设置，统一控件样式、圆角与弹窗动效。\n- 修复搜索框在弹窗和下拉菜单中可能导致崩溃的问题。\n- 修复侧栏避让原生面板后拖动跳位的问题，临时避让不会改变保存的停靠位置。\n- 修复硬件调节笔刷大小和不透明度时，预览窗口定位偏移的问题。"
+  "versionCode": 71,
+  "versionName": "1.11.7",
+  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/872524487",
+  "sha256": "140c633cd13c41c137f7963eba392f9d61842d9c9a7e5f419ad8346dc3ed626b",
+  "size": 7696114,
+  "notes": "- 修复图层和素材库装饰框的避让位置。侧栏在右边时，装饰框向左避开侧栏，打开和关闭时侧栏保持原位。\n- 侧栏停靠在右边时，中间按钮改为向左滑动触发 Shift（或已自定义的横滑动作），设置文案同步更新。"
 }
