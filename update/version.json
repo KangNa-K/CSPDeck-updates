@@ -1,8 +1,8 @@
 {
-  "versionCode": 71,
-  "versionName": "1.11.7",
-  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/872524487",
-  "sha256": "140c633cd13c41c137f7963eba392f9d61842d9c9a7e5f419ad8346dc3ed626b",
-  "size": 7696114,
-  "notes": "- 修复图层和素材库装饰框的避让位置。侧栏在右边时，装饰框向左避开侧栏，打开和关闭时侧栏保持原位。\n- 侧栏停靠在右边时，中间按钮改为向左滑动触发 Shift（或已自定义的横滑动作），设置文案同步更新。"
+  "versionCode": 72,
+  "versionName": "1.11.8",
+  "sha256": "774be634747f0d6245bc1cc6d2f90626474abf7f3bfc0c6ae175fec4d3dc1a3e",
+  "size": 7705802,
+  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/873242456",
+  "notes": "- 调整自定义菜单总览和编辑界面。左侧新增独立的「六格工具轮」入口，位于「环形工具轮」和「普通菜单」之间。\n- 优化自定义菜单的宽屏布局和预览编辑入口，移除顶部导航的斜杠和入口旁的菜单总数。\n- 统一「设置」与「布局」页的顶部横条，将「外设按键」页的「更多」按钮移至连接状态左侧。"
 }
