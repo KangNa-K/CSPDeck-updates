@@ -1,8 +1,8 @@
 {
-  "versionCode": 76,
-  "versionName": "1.12.2",
-  "sha256": "dd2375a31260a5ef4337607073fe0712a62b4a0fa9e3faad4581089e4bcd8385",
-  "size": 7957266,
-  "notes": "# CSPDeck 1.12.2\n\n- 修复 Android 已识别 TourBox、应用却可能搜不到设备的问题，改善 Lite BT、Elite Plus 等机型的蓝牙连接与重连。\n- 配对认证失败后暂停自动重连并提示处理方法，避免反复弹出系统 PIN 码错误。\n- 选择 TourBox 系统键盘后可查看原有按键和旋钮绑定，设备检查会分别显示键盘与专用通道的连接状态。\n",
-  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/922003362"
+  "versionCode": 77,
+  "versionName": "1.12.3",
+  "sha256": "7222af82c6aff639e84430a249433858537012b959326ece844a9e5e2e75994f",
+  "size": 7966838,
+  "notes": "# CSPDeck 1.12.3\n\n- TourBox 蓝牙连接会等待系统配对完成，并在上一次连接释放后再连接，减少 Lite BT、Elite Plus 等设备反复重连的问题。\n- 普通掉线会逐步延长重试间隔。遇到配对认证错误会暂停自动重连，可在系统蓝牙设置中处理后手动连接。\n- 在 TourBox 连接页展开「蓝牙诊断」，可查看并复制系统键盘、配对和专用通道状态，以及最近的失败步骤。\n- 修复断开 Elite Plus 后切换到 Lite BT 键盘时，外设按键页仍显示旧型号按键图的问题。\n",
+  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/922329682"
 }
