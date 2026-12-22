@@ -1,8 +1,8 @@
 {
-  "versionCode": 74,
-  "versionName": "1.12.0",
-  "sha256": "3e0e46e42edbf947f69a8fc0af25f9ea14f27be61fe1b6a45821a18f4bf88853",
-  "size": 7950898,
-  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/918499872",
-  "notes": "新增并完善外设输入能力。\n\n- 支持 Q36 Pro 按键、旋钮与体感操作配置，并加入设备诊断和设置入口。\n- 扩展硬件快捷键的长按、自动重复和按键组合处理。\n- 完善自定义工具轮、滚轮与连续输入路由。\n- 优化外设按键管理、绑定编辑和转换界面。"
+  "versionCode": 75,
+  "versionName": "1.12.1",
+  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/920797256",
+  "sha256": "9ea7d17065f8e86f712ba0778b7672165353f743d4a998a2d792739d067476cd",
+  "size": 7951238,
+  "notes": "# CSPDeck 1.12.1\n\n- 修复硬件键同时配置双击和长按时，持续输出被延迟或重复触发的问题。\n- 持续输出在第一次按下时生效并在物理松开时停止；进入长按时先释放普通输出。\n- 双击候选不再重复启动普通动作，切换到长按时会释放已有的按键与色随保持。\n"
 }
