@@ -1,8 +1,8 @@
 {
-  "versionCode": 75,
-  "versionName": "1.12.1",
-  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/920797256",
-  "sha256": "9ea7d17065f8e86f712ba0778b7672165353f743d4a998a2d792739d067476cd",
-  "size": 7951238,
-  "notes": "# CSPDeck 1.12.1\n\n- 修复硬件键同时配置双击和长按时，持续输出被延迟或重复触发的问题。\n- 持续输出在第一次按下时生效并在物理松开时停止；进入长按时先释放普通输出。\n- 双击候选不再重复启动普通动作，切换到长按时会释放已有的按键与色随保持。\n"
+  "versionCode": 76,
+  "versionName": "1.12.2",
+  "sha256": "dd2375a31260a5ef4337607073fe0712a62b4a0fa9e3faad4581089e4bcd8385",
+  "size": 7957266,
+  "notes": "# CSPDeck 1.12.2\n\n- 修复 Android 已识别 TourBox、应用却可能搜不到设备的问题，改善 Lite BT、Elite Plus 等机型的蓝牙连接与重连。\n- 配对认证失败后暂停自动重连并提示处理方法，避免反复弹出系统 PIN 码错误。\n- 选择 TourBox 系统键盘后可查看原有按键和旋钮绑定，设备检查会分别显示键盘与专用通道的连接状态。\n",
+  "apkUrl": "https://api.github.com/repos/KangNa-K/CSPDeck-updates/releases/assets/922003362"
 }
